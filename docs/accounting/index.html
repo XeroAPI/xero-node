@@ -6462,21 +6462,20 @@ ul.nav-tabs {
       </div>
       <fieldset class='api-set'>
         <select name="form" id="api-set-selection" onchange="routeDocs(this);">
-          <!-- *****REPLACE***** `xero-node` with the correct repo naming pattern + also add/delete api sets (ex. Ruby does not have Bankfeeds) -->
           <option data-url="#">-API-</option>
           <option data-url="https://xeroapi.github.io/xero-node/accounting/index.html" value="Accounting">Accounting</option>
           <option data-url="https://xeroapi.github.io/xero-node/assets/index.html" value="Asset">Assets</option>
-          <option data-url="https://xeroapi.github.io/xero-node/files/index.html" value="Files">Files</option>
+          <option data-url="https://xeroapi.github.io/xero-node/payroll-au/index.html" value="PayrollAu">Payroll AU</option>
+          <option data-url="https://xeroapi.github.io/xero-node/payroll-au-v2/index.html" value="PayrollAuV2">Payroll AU V2</option>
+          <option data-url="https://xeroapi.github.io/xero-node/payroll-uk/index.html" value="PayrollUk">Payroll UK</option>
+          <option data-url="https://xeroapi.github.io/xero-node/payroll-nz/index.html" value="PayrollNz">Payroll NZ</option>
           <option data-url="https://xeroapi.github.io/xero-node/projects/index.html" value="Project">Projects</option>
-          <option data-url="https://xeroapi.github.io/xero-node/payroll-au/index.html" value="PayrollAu">Payroll (AU)</option>
-          <option data-url="https://xeroapi.github.io/xero-node/payroll-au-v2/index.html" value="PayrollAuV2">Payroll (AU) V2</option>
-          <option data-url="https://xeroapi.github.io/xero-node/payroll-uk/index.html" value="PayrollUk">Payroll (UK)</option>
-          <option data-url="https://xeroapi.github.io/xero-node/payroll-nz/index.html" value="PayrollNz">Payroll (NZ)</option>
-          <option data-url="https://xeroapi.github.io/xero-node/bankfeeds/index.html" value="Bankfeeds">Bankfeeds</option>
+          <option data-url="https://xeroapi.github.io/xero-node/bankfeeds/index.html" value="BankFeeds">Bank Feeds</option>
+          <option data-url="https://xeroapi.github.io/xero-node/files/index.html" value="Files">Files</option>
           <option data-url="https://xeroapi.github.io/xero-node/appstore/index.html" value="AppStore">App Store</option>
           <option data-url="https://xeroapi.github.io/xero-node/finance/index.html" value="Finance">Finance</option>
           <option data-url="https://xeroapi.github.io/xero-node/account-data/index.html" value="AccountData">Account Data</option>
-          <option data-url="https://xeroapi.github.io/xero-node/bankfeeds-v2/index.html" value="FeedConnections">Bankfeeds V2</option>
+          <option data-url="https://xeroapi.github.io/xero-node/bankfeeds-v2/index.html" value="FeedConnections">Bank Feeds V2</option>
         </select>
       </fieldset>
       <div class='api-set-wrapper'>
@@ -6518,7 +6517,7 @@ ul.nav-tabs {
           <nav id="scrollingNav">
             <ul class="sidenav nav nav-list">
               <li class="nav-header" data-group="Accounting"><strong>SDK: </strong><span id='sdk-name'></span></li>
-              <li class="nav-header" data-group="Accounting"><strong>VSN: </strong>20.3.0</li>
+              <li class="nav-header" data-group="Accounting"><strong>VSN: </strong>20.4.0</li>
               <li class="nav-header" data-group="Accounting"><a href="#api-Accounting">Methods</a></li>
               <li data-group="Accounting" data-name="createAccount" class="">
                 <a href="#api-Accounting-createAccount">createAccount</a>
