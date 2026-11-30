@@ -57,14 +57,17 @@ export class XeroClient {
   constructor(readonly config?: IXeroClientConfig) {
     this.accountingApi = new xero.AccountingApi();
     this.assetApi = new xero.AssetApi();
-    this.filesApi = new xero.FilesApi();
-    this.projectApi = new xero.ProjectApi();
     this.payrollAUApi = new xero.PayrollAuApi();
-    this.bankFeedsApi = new xero.BankFeedsApi();
+    this.payrollAUV2Api = new xero.PayrollAuV2Api();
     this.payrollUKApi = new xero.PayrollUkApi();
     this.payrollNZApi = new xero.PayrollNzApi();
+    this.projectApi = new xero.ProjectApi();
+    this.bankFeedsApi = new xero.BankFeedsApi();
+    this.filesApi = new xero.FilesApi();
     this.appStoreApi = new xero.AppStoreApi();
     this.financeApi = new xero.FinanceApi();
+    this.accountDataApi = new xero.AccountDataApi();
+    this.bankFeedsV2Api = new xero.FeedConnectionsApi();
   };
 
   private _tokenSet: TokenSet = new TokenSet;
@@ -72,14 +75,17 @@ export class XeroClient {
 
   readonly accountingApi: xero.AccountingApi;
   readonly assetApi: xero.AssetApi;
-  readonly filesApi: xero.FilesApi;
-  readonly projectApi: xero.ProjectApi;
   readonly payrollAUApi: xero.PayrollAuApi;
-  readonly bankFeedsApi: xero.BankFeedsApi;
+  readonly payrollAUV2Api: xero.PayrollAuV2Api;
   readonly payrollUKApi: xero.PayrollUkApi;
   readonly payrollNZApi: xero.PayrollNzApi;
+  readonly projectApi: xero.ProjectApi;
+  readonly bankFeedsApi: xero.BankFeedsApi;
+  readonly filesApi: xero.FilesApi;
   readonly appStoreApi: xero.AppStoreApi;
   readonly financeApi: xero.FinanceApi;
+  readonly accountDataApi: xero.AccountDataApi;
+  readonly bankFeedsV2Api: xero.FeedConnectionsApi;
 
   openIdClient: Client; // from openid-client
 
@@ -276,13 +282,16 @@ export class XeroClient {
 
     this.accountingApi.accessToken = accessToken;
     this.assetApi.accessToken = accessToken;
-    this.filesApi.accessToken = accessToken;
-    this.projectApi.accessToken = accessToken;
     this.payrollAUApi.accessToken = accessToken;
-    this.bankFeedsApi.accessToken = accessToken;
+    this.payrollAUV2Api.accessToken = accessToken;
     this.payrollUKApi.accessToken = accessToken;
     this.payrollNZApi.accessToken = accessToken;
+    this.projectApi.accessToken = accessToken;
+    this.bankFeedsApi.accessToken = accessToken;
+    this.filesApi.accessToken = accessToken;
     this.appStoreApi.accessToken = accessToken;
     this.financeApi.accessToken = accessToken;
+    this.accountDataApi.accessToken = accessToken;
+    this.bankFeedsV2Api.accessToken = accessToken;
   }
 }

@@ -39,7 +39,7 @@ export enum FeedConnectionsApiApiKeys {
 
 export class FeedConnectionsApi {
     protected _basePath = defaultBasePath;
-    protected defaultHeaders : any = {'user-agent': 'xero-node-20.3.0'};
+    protected defaultHeaders : any = {'user-agent': 'xero-node-20.4.0'};
     protected _useQuerystring : boolean = false;
     protected binaryHeaders : any = {};
 
