@@ -201,7 +201,9 @@ export class XeroClient {
 
   public async getClientCredentialsToken(): Promise<TokenSet> {
     const { clientId, clientSecret, grantType, scopes } = this.config;
-    const result = await this.tokenRequest(clientId, clientSecret, { grant_type: grantType, scopes });
+    const body: Record<string, string> = { grant_type: grantType };
+    if (scopes?.length) body.scope = scopes.join(' ');
+    const result = await this.tokenRequest(clientId, clientSecret, body);
     const tokenSet = result.body;
     this._tokenSet = new TokenSet(tokenSet);
     this.setAccessToken();
