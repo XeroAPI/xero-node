@@ -103,9 +103,9 @@ export class Organisation {
     */
     'shortCode'?: string;
     /**
-    * Organisation Classes describe which plan the Xero organisation is on (e.g. DEMO, TRIAL, PREMIUM)
+    * Organisation Classes describe which plan the Xero organisation is on (e.g. DEMO, TRIAL, PREMIUM). This set may grow over time; treat unrecognised values as valid.
     */
-    '_class'?: Organisation.ClassEnum;
+    '_class'?: string;
     /**
     * BUSINESS or PARTNER. Partner edition organisations are sold exclusively through accounting partners and have restricted functionality (e.g. no access to invoicing)
     */
@@ -264,7 +264,7 @@ export class Organisation {
         {
             "name": "_class",
             "baseName": "Class",
-            "type": "Organisation.ClassEnum"
+            "type": "string"
         },
         {
             "name": "edition",
@@ -387,31 +387,6 @@ export namespace Organisation {
         LLC = <any> 'LLC',
         NOTLLC = <any> 'NOTLLC',
         UNSPECIFIED = <any> 'UNSPECIFIED'
-    }
-    export enum ClassEnum {
-        DEMO = <any> 'DEMO',
-        TRIAL = <any> 'TRIAL',
-        STARTER = <any> 'STARTER',
-        STANDARD = <any> 'STANDARD',
-        PREMIUM = <any> 'PREMIUM',
-        PREMIUM20 = <any> 'PREMIUM_20',
-        PREMIUM50 = <any> 'PREMIUM_50',
-        PREMIUM100 = <any> 'PREMIUM_100',
-        LEDGER = <any> 'LEDGER',
-        GSTCASHBOOK = <any> 'GST_CASHBOOK',
-        NONGSTCASHBOOK = <any> 'NON_GST_CASHBOOK',
-        ULTIMATE = <any> 'ULTIMATE',
-        LITE = <any> 'LITE',
-        ULTIMATE10 = <any> 'ULTIMATE_10',
-        ULTIMATE20 = <any> 'ULTIMATE_20',
-        ULTIMATE50 = <any> 'ULTIMATE_50',
-        ULTIMATE100 = <any> 'ULTIMATE_100',
-        IGNITE = <any> 'IGNITE',
-        GROW = <any> 'GROW',
-        COMPREHENSIVE = <any> 'COMPREHENSIVE',
-        SIMPLE = <any> 'SIMPLE',
-        BASICLITE = <any> 'BASICLITE',
-        ULTRA = <any> 'ULTRA'
     }
     export enum EditionEnum {
         BUSINESS = <any> 'BUSINESS',
