@@ -336,7 +336,6 @@ let enumsMap: {[index: string]: any} = {
         "Organisation.SalesTaxBasisEnum": Organisation.SalesTaxBasisEnum,
         "Organisation.SalesTaxPeriodEnum": Organisation.SalesTaxPeriodEnum,
         "Organisation.OrganisationEntityTypeEnum": Organisation.OrganisationEntityTypeEnum,
-        "Organisation.ClassEnum": Organisation.ClassEnum,
         "Organisation.EditionEnum": Organisation.EditionEnum,
         "Overpayment.TypeEnum": Overpayment.TypeEnum,
         "Overpayment.StatusEnum": Overpayment.StatusEnum,
