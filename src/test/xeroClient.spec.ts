@@ -103,6 +103,23 @@ describe('the XeroClient', () => {
       expect(xeroClient.config.grantType).toEqual('client_credentials')
     });
 
+    it('sends client credentials scopes using the correct OAuth parameter', async () => {
+      const tokenRequest = nock('https://identity.xero.com')
+      .post('/connect/token', /grant_type=client_credentials&scope=profile%20email%20openid/)
+      .reply(200, tokenSetJson);
+
+      const client = new XeroClient({
+        clientId: 'test-client-id',
+        clientSecret: 'test-client-secret',
+        grantType: 'client_credentials',
+        scopes: ['profile', 'email', 'openid']
+      });
+
+    await client.getClientCredentialsToken();
+
+    expect(tokenRequest.isDone()).toBe(true);
+  });
+
     it('initialize() returns the client', async () => {
       const xeroClient = await xero.initialize()
       expect(xeroClient).toHaveProperty('accountingApi')
